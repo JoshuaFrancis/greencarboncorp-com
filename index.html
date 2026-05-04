@@ -20,8 +20,76 @@
 {
   "@context": "https://schema.org",
   "@graph": [
-    {"@type":"WebSite","@id":"https://greencarboncorp.com/#website","url":"https://greencarboncorp.com/","name":"Green Carbon Corp","inLanguage":"en-CA"},
-    {"@type":"WebPage","@id":"https://greencarboncorp.com/#webpage","url":"https://greencarboncorp.com/","name":"greencarboncorp.com — Premium Domain For Sale","description":"The domain greencarboncorp.com is available for acquisition. A credible .co for a carbon credit developer, nature-based solutions company, voluntary carbon market platform, or climate technology corporation.","isPartOf":{"@id":"https://greencarboncorp.com/#website"},"inLanguage":"en-CA"}
+    {
+      "@type": "WebSite",
+      "@id": "https://greencarboncorp.com/#website",
+      "url": "https://greencarboncorp.com/",
+      "name": "Green Carbon Corp",
+      "inLanguage": "en-CA"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://greencarboncorp.com/#webpage",
+      "url": "https://greencarboncorp.com/",
+      "name": "greencarboncorp.com — Premium Domain For Sale",
+      "description": "The domain greencarboncorp.com is available for acquisition. A credible .co for a carbon credit developer, nature-based solutions company, voluntary carbon market platform, or climate technology corporation.",
+      "isPartOf": {
+        "@id": "https://greencarboncorp.com/#website"
+      },
+      "inLanguage": "en-CA"
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://greencarboncorp.com/#offer",
+      "name": "greencarboncorp.com — Premium Domain For Sale",
+      "description": "The domain greencarboncorp.com is available for acquisition. Contact the owner directly to make an offer. Brokers welcome.",
+      "url": "https://greencarboncorp.com/",
+      "availability": "https://schema.org/InStock",
+      "seller": {
+        "@type": "Organization",
+        "name": "Domain Portfolio",
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "BC",
+          "addressCountry": "CA"
+        }
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "owner@greencarboncorp.com",
+        "contactType": "sales"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://greencarboncorp.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is greencarboncorp.com available for purchase?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "greencarboncorp.com is currently available for acquisition. Send an enquiry directly to owner@greencarboncorp.com. Brokers are welcome and confidentiality is assumed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I make an offer on greencarboncorp.com?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the contact form on this page or email owner@greencarboncorp.com directly with your offer. The owner reads all enquiries personally and responds to serious offers promptly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is selling greencarboncorp.com?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "greencarboncorp.com is held by a private domain portfolio based in British Columbia, Canada, and is available for transfer to any qualified buyer worldwide."
+          }
+        }
+      ]
+    }
   ]
 }
 </script>
@@ -52,10 +120,6 @@
   <div class="hero__inner">
     <div class="hero__top">
       <div class="hero__left">
-        <div class="hero__badge">
-          <span class="hero__badge-dot" aria-hidden="true"></span>
-          <span class="hero__badge-text">Climate technology domain</span>
-        </div>
         <h1 class="hero__hed">The corporate name for serious <em>carbon work.</em></h1>
       </div>
       <div class="hero__right">
@@ -142,6 +206,27 @@
     </form>
   </div>
 </section>
+
+<section class="faq" aria-label="Frequently asked questions">
+  <div class="faq__inner">
+    <h2 class="faq__title">Common questions about greencarboncorp.com</h2>
+    <div class="faq__list">
+      <div class="faq__item">
+        <h3 class="faq__q">Is greencarboncorp.com available for purchase?</h3>
+        <p class="faq__a">greencarboncorp.com is currently available for acquisition. Send an enquiry directly to owner@greencarboncorp.com. Brokers are welcome and confidentiality is assumed on all enquiries.</p>
+      </div>
+      <div class="faq__item">
+        <h3 class="faq__q">How do I make an offer on greencarboncorp.com?</h3>
+        <p class="faq__a">Use the contact form above or email owner@greencarboncorp.com directly with your offer or message. The owner reads all enquiries personally and responds to serious offers promptly.</p>
+      </div>
+      <div class="faq__item">
+        <h3 class="faq__q">Who is selling greencarboncorp.com?</h3>
+        <p class="faq__a">greencarboncorp.com is held by a private domain portfolio based in British Columbia, Canada. The domain is available for transfer to any qualified buyer worldwide.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 
 </main>
 
